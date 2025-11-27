@@ -1,0 +1,14 @@
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/bin/Debug/net10.0/Jiggle_Jiggle_Wiggle
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/bin/Debug/net10.0/Jiggle_Jiggle_Wiggle.deps.json
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/bin/Debug/net10.0/Jiggle_Jiggle_Wiggle.runtimeconfig.json
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/bin/Debug/net10.0/Jiggle_Jiggle_Wiggle.dll
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/bin/Debug/net10.0/Jiggle_Jiggle_Wiggle.pdb
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.GeneratedMSBuildEditorConfig.editorconfig
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.AssemblyInfoInputs.cache
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.AssemblyInfo.cs
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.csproj.CoreCompileInputs.cache
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.dll
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/refint/Jiggle_Jiggle_Wiggle.dll
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.pdb
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/Jiggle_Jiggle_Wiggle.genruntimeconfig.cache
+/home/igo/Projects/Random/jiggle_jiggle_wiggle/Jiggle_Jiggle_Wiggle/obj/Debug/net10.0/ref/Jiggle_Jiggle_Wiggle.dll
